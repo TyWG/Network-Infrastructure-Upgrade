@@ -134,7 +134,16 @@ Network-Infrastructure-Upgrade/
 
 ## Evidence
 
-Supporting photographs and documentation will be added to this repository to demonstrate the practical work undertaken during the project.
+## Evidence
+
+Supporting photographs are organised into four folders corresponding to the main activities undertaken during the project:
+
+- **Network Mapping:** Evidence of network mapping and physical port identification.
+- **Switch Configuration:** Photographs of the network switching infrastructure and configuration work.
+- **Cable Testing:** Evidence of Ethernet cable testing and connectivity checks.
+- **Change Management:** Supporting photographs relevant to the project delivery and implementation activities.
+
+The evidence complements the supporting documentation and demonstrates practical involvement in the infrastructure upgrade.
 
 ## Disclaimer
 
