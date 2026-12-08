@@ -113,7 +113,8 @@ The experience has contributed to my ongoing development as an IT professional a
 ## Repository Structure
 
 ```text
-network-infrastructure-upgrade/
+
+Network-Infrastructure-Upgrade/
 │
 ├── README.md
 │
@@ -124,7 +125,11 @@ network-infrastructure-upgrade/
 │   └── 04-change-management.md
 │
 └── evidence/
-    └── approved-project-photographs/
+    ├── 01-network-mapping/
+    ├── 02-switch-configuration/
+    ├── 03-cable-testing/
+    └── 04-change-management/
+
 ```
 
 ## Evidence
